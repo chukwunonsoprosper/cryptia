@@ -1,3 +1,5 @@
+
+
 # CryptiaJS 🔐
 
 CryptiaJS is a lightweight and secure JavaScript library for encrypting and decrypting text using a substitution cipher. Whether you're safeguarding sensitive data in web applications or adding encryption to your server-side projects, CryptiaJS is designed to be fast, reliable, and easy to use. ⚡
@@ -59,7 +61,7 @@ const encryptionKey = 'MySecureKey1';
 const encryptedResult = cryptia.encrypt(plainText, encryptionKey)
 console.log('Encrypted Text:', encryptedResult.data);
 
-const decryptedResult = cryptia.decrypt(encryptedResult, encryptionKey)
+const decryptedResult = cryptia.decrypt(encryptedResult.data, encryptionKey)
 console.log('Decrypted Text:', decryptedResult.data);
 
 ```
@@ -88,4 +90,3 @@ Builder: Chukwunonso Prosper & other contributors.
 
 📢 Follow for updates & discussions:
 - 🐦 Twitter: [@prospercode](https://x.com/prospercode)
-
